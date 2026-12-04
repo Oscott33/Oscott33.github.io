@@ -212,3 +212,25 @@ footer {
         padding: 60px 0;
     }
 }
+
+
+/* Keep the four academic project cards balanced on desktop. */
+#projects .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#projects .card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+#projects .card p { flex: 1; }
+#projects .project-label {
+    color: #5f6b67;
+    font-size: .8rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+@media (max-width: 800px) {
+    #projects .card-grid { grid-template-columns: 1fr; }
+    section { scroll-margin-top: 160px; }
+}
