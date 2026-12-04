@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An ethical analysis of artificial intelligence, human accountability, algorithmic bias, environmental impacts, and the importance of preserving independent human judgment.">
+  <title>Governing Artificial Intelligence Without Giving Up Human Judgment | Olivia Scott</title>
+  <style>
+    :root {
+      --usf-green: #006747;
+      --usf-dark: #004b36;
+      --usf-gold: #cfc493;
+      --ink: #202623;
+      --muted: #65706a;
+      --paper: #ffffff;
+      --page: #f5f6f3;
+      --line: #d9dfda;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--page);
+      line-height: 1.75;
+    }
+
+    .site-header {
+      background: var(--usf-green);
+      color: white;
+      border-bottom: 5px solid var(--usf-gold);
+    }
+
+    .header-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      letter-spacing: .03em;
+    }
+
+    .back-link {
+      color: white;
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: .95rem;
+      border: 1px solid rgba(255,255,255,.65);
+      border-radius: 999px;
+      padding: .45rem .8rem;
+    }
+
+    .back-link:hover,
+    .back-link:focus {
+      background: white;
+      color: var(--usf-dark);
+      outline: none;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .paper {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 14px 38px rgba(0, 50, 35, .08);
+      padding: clamp(1.5rem, 4vw, 3.5rem);
+    }
+
+    .eyebrow {
+      margin: 0 0 .4rem;
+      color: var(--usf-green);
+      font: 700 .78rem/1.3 Arial, Helvetica, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--usf-dark);
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+    }
+
+    .author {
+      margin: .7rem 0 2.1rem;
+      color: var(--muted);
+      font: 600 1rem/1.4 Arial, Helvetica, sans-serif;
+    }
+
+    h2 {
+      margin: 2.25rem 0 .75rem;
+      padding-bottom: .35rem;
+      color: var(--usf-dark);
+      font-size: 1.35rem;
+      line-height: 1.3;
+      border-bottom: 2px solid var(--usf-gold);
+    }
+
+    p {
+      margin: 0 0 1.15rem;
+    }
+
+    .reference {
+      padding-left: 1.5rem;
+      text-indent: -1.5rem;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--usf-green);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--usf-dark);
+    }
+
+    .page-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem;
+      margin: 0 0 1.4rem;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .button {
+      display: inline-block;
+      border: 1px solid var(--usf-green);
+      border-radius: 8px;
+      padding: .55rem .85rem;
+      color: var(--usf-green);
+      background: white;
+      text-decoration: none;
+      font-size: .9rem;
+      cursor: pointer;
+    }
+
+    .button:hover,
+    .button:focus {
+      color: white;
+      background: var(--usf-green);
+    }
+
+    footer {
+      max-width: 900px;
+      margin: 0 auto 2rem;
+      padding: 0 1.25rem;
+      color: var(--muted);
+      text-align: center;
+      font: .85rem/1.5 Arial, Helvetica, sans-serif;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      main {
+        margin-top: 1rem;
+      }
+
+      .paper {
+        border-radius: 10px;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .site-header,
+      .page-tools,
+      footer {
+        display: none;
+      }
+
+      main {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .paper {
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      h2 {
+        break-after: avoid;
+      }
+
+      p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+    .course-list { padding-left: 1.5rem; margin: 0 0 1.15rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">Olivia Scott | ePortfolio</div>
+      <a class="back-link" href="index.html#projects">&larr; Back to Projects</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-tools">
+      <a class="button" href="index.html">Portfolio Home</a>
+      <a class="button" href="index.html#projects">All Projects</a>
+      <button class="button" type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <article class="paper">
+      <p class="eyebrow">Case Study Ethical Analysis • SLO #4</p>
+      <h1>Governing Artificial Intelligence Without Giving Up Human Judgment</h1>
+      <p class="author">Olivia Scott</p>
+      <h2>Introduction</h2>
+<p>Artificial intelligence (AI) is becoming part of how people study, work, receive healthcare, and make everyday choices. I see real opportunities in this technology, especially when it helps people find information faster or makes important services more accessible. At the same time, I do not think convenience should be the main standard for deciding whether an AI system is acceptable. A system can be useful and still produce unfair, misleading, or environmentally costly results. My position is that society should regulate AI according to the harm it could cause, keep people and organizations accountable for its decisions, and protect the ability of individuals to think independently. This approach would allow innovation without assuming that technology automatically knows what is best for everyone.</p>
+<h2>AI as a Tool, Agent, or Legal Person</h2>
+<p>I believe AI should currently be treated as a powerful tool, even when it can operate with considerable independence. There is a meaningful difference between acting autonomously and being a person. An AI system may schedule tasks, generate recommendations, or carry out a series of instructions without constant human involvement. However, those abilities do not establish that it has consciousness, moral understanding, or the interests that usually justify personal rights. Calling an AI an “agent” can describe how it functions, but it should not automatically give that system the legal standing of a human being.</p>
+<p>The course discussion presents a more challenging possibility: Yuval Noah Harari argues that AI may become influential because it can produce ideas and act in ways people did not specifically predict (Harari, 2026). I take that concern seriously. A technology does not have to be alive to influence elections, financial decisions, or public opinion. Still, giving AI legal personhood now could create a dangerous accountability gap. If an automated system discriminates against a job applicant, I would want the employer and the technology provider to explain what happened. I would not want either organization to claim that the AI itself is responsible and therefore no human institution can be held accountable.</p>
+<p>I could imagine revisiting the question of AI rights if credible evidence someday demonstrated capacities that justify moral consideration. That would require public debate involving scientists, philosophers, legal scholars, and affected communities rather than a decision made by technology companies alone. Until then, laws should focus on the humans who design, deploy, and profit from AI. The European Union’s AI Act offers a useful example of risk-based oversight: Article 14 requires human oversight for high-risk AI systems so that people can recognize and address risks to health, safety, and fundamental rights (European Parliament &amp; Council of the European Union, 2024). I support that general principle because responsibility should remain identifiable even when a system is complicated.</p>
+<h2>Preventing Bias and Environmental Harm</h2>
+<p>Algorithmic bias is one of the most immediate reasons AI needs stronger oversight. AI systems learn patterns from data, and historical data can reflect unequal treatment. For example, if a hiring system is trained on past decisions from a workplace that favored certain applicants, it could repeat those preferences while appearing objective. The same problem becomes even more serious in healthcare, where an inaccurate recommendation could influence who receives testing, treatment, or follow-up care. A computer-generated result should not be assumed to be fair simply because a person did not write the final recommendation.</p>
+<p>I think organizations should test AI systems before deployment and continue testing them afterward. That means checking error rates across relevant groups, documenting where training data came from, protecting private information, and allowing affected people to challenge consequential decisions. Independent audits are especially important when companies have a financial incentive to describe their products as reliable. The National Institute of Standards and Technology (NIST, 2023) recommends a structured approach to governing, mapping, measuring, and managing AI risks. Its framework is voluntary, but I believe some of these practices should become enforceable requirements for high-risk applications. Organizations should also report serious failures and make meaningful corrections instead of quietly updating a system after people have already been harmed.</p>
+<p>Environmental damage deserves similar attention. AI may feel like an invisible digital service, but it depends on physical servers, cooling systems, electricity, and infrastructure. The International Energy Agency (IEA, 2025) estimated that data centers consumed approximately 415 terawatt-hours of electricity in 2024 and projected that demand could reach around 945 terawatt-hours by 2030. These figures concern data centers overall, not AI alone, but AI is an important driver of growth. Electricity demand can increase emissions depending on how power is generated, while cooling and construction can create additional local pressures.</p>
+<p>I would support rules requiring large AI operators to report energy use, water consumption, and the environmental effects of new facilities. Governments could encourage efficient models, cleaner energy, responsible water management, and data center locations that do not place unnecessary strain on nearby communities. However, I would not support banning all energy-intensive AI uses. Some applications may improve medical research, accessibility, or energy efficiency enough to justify their costs. The more reasonable question is whether the public benefit outweighs the resources used and whether companies are doing what they can to reduce harm. That judgment should be transparent rather than left entirely to the companies selling the technology.</p>
+<h2>Human Autonomy and Everyday Decisions</h2>
+<p>My biggest concern about everyday AI use is not that people will suddenly stop thinking, but that they may gradually stop practicing certain kinds of thinking. AI can be helpful for brainstorming, organizing complicated information, translating text, or identifying questions to ask a professional. I use the same basic distinction when thinking about a calculator: it can save time without replacing the need to understand what the answer means. Problems arise when a person accepts an AI recommendation without checking its assumptions or considering other possibilities.</p>
+<p>The course materials raise this concern through the idea that people can lose their ability to deliberate when they repeatedly hand decisions over to machines (Institute for Ethics in AI Oxford, 2025). I agree that this is a risk, although I do not believe every use of AI weakens critical thinking. Sometimes a well-designed AI tool can expose people to perspectives they had not considered. The important difference is whether the user is actively evaluating the response or simply following it. For lower-stakes choices, such as drafting a grocery list, extensive oversight may be unnecessary. For medical care, legal matters, financial decisions, and education, people should understand the reasoning, verify important claims, and retain the ability to disagree.</p>
+<p>Frogs provide an interesting example of why context matters when interpreting information. Some frog species are sensitive to changes in habitat conditions, which makes them useful indicators in environmental research. Yet a single observation about a frog population does not explain the entire health of an ecosystem. Researchers still need to investigate causes, compare evidence, and account for other factors. I think AI outputs should be treated in a similar way: they can be valuable signals, but they are not complete explanations. A confident-looking answer is only one piece of information, and responsible decision-making requires asking what evidence supports it.</p>
+<p>In schools, I would encourage students to use AI for practice questions, feedback, and explanations while still completing their own reasoning and checking sources. At work, employees should receive training on when AI can assist and when professional judgment must take priority. People should also be told when AI substantially influences a decision about them. These practices would make AI a partner in the thinking process instead of an authority that replaces it.</p>
+<h2>Conclusion</h2>
+<p>Overall, I support AI development, but I do not support treating technological progress as an excuse to weaken ethical standards. AI should remain a tool under human and institutional responsibility unless future evidence gives society a compelling reason to reconsider its moral status. High-risk uses need enforceable safeguards against bias, meaningful opportunities to appeal decisions, and honest reporting of environmental costs. Just as importantly, individuals need to keep practicing judgment rather than outsourcing every difficult choice. To me, responsible AI governance means asking not only what a system can do, but who benefits, who might be harmed, and who will answer when something goes wrong. If those questions guide regulation and everyday use, AI can expand human opportunities without diminishing human responsibility.</p>
+<h2>References</h2>
+<p class="reference">European Parliament &amp; Council of the European Union. (2024). Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng" target="_blank" rel="noopener">https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng</a></p>
+<p class="reference">Harari, Y. N. (2026, January 25). An honest conversation on AI and humanity [Video]. YouTube. <a href="https://www.youtube.com/watch?v=QiT2yK-5-yg" target="_blank" rel="noopener">https://www.youtube.com/watch?v=QiT2yK-5-yg</a></p>
+<p class="reference">Institute for Ethics in AI Oxford. (2025, December 9). Accelerating AI ethics podcast: From philosophy to code: The role of the humanities in the AI age [Video]. YouTube. <a href="https://www.youtube.com/watch?v=SIhNy40uPrg" target="_blank" rel="noopener">https://www.youtube.com/watch?v=SIhNy40uPrg</a></p>
+<p class="reference">International Energy Agency. (2025). Energy and AI. <a href="https://www.iea.org/reports/energy-and-ai" target="_blank" rel="noopener">https://www.iea.org/reports/energy-and-ai</a></p>
+<p class="reference">National Institute of Standards and Technology. (2023). Artificial intelligence risk management framework (AI RMF 1.0) (NIST AI 100-1). <a href="https://doi.org/10.6028/NIST.AI.100-1" target="_blank" rel="noopener">https://doi.org/10.6028/NIST.AI.100-1</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <p>Olivia Scott ePortfolio &middot; <a href="https://oscott33.github.io">oscott33.github.io</a></p>
+  </footer>
+</body>
+</html>
